@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T17:12:21.640Z",
-  "run": 4,
+  "generatedAt": "2026-12-20T21:27:51.113Z",
+  "run": 5,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 0,
+  "index": 6,
   "total": 12,
   "story": {
-    "name": "Riya",
-    "age": 9,
-    "city": "Pune",
-    "frame": "The Round in Lenskart Teal",
-    "quote": "The first time I could read the bus number before the bus stopped."
+    "name": "Ananya",
+    "age": 41,
+    "city": "Mumbai",
+    "frame": "The Oval in Tortoise",
+    "quote": "The first time the menu didn’t need to be held at arm’s length."
   }
 }
