@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-20T11:53:58.110Z",
+  "run": 0,
+  "trigger": "local",
+  "publisher": "Local build",
+  "index": 11,
+  "total": 12,
+  "story": {
+    "name": "Neel",
+    "age": 52,
+    "city": "Indore",
+    "frame": "The Aviator in Midnight Navy",
+    "quote": "The first time my granddaughter’s drawings had details."
+  }
+}

@@ -1,5 +1,5 @@
-// Picks the next "first pair" story and writes site/live.json.
-// Runs inside GitHub Actions on every push, on a schedule, and on manual dispatch.
+// Picks the next "first pair" story and writes live.json (committed by the publish workflow).
+// Runs inside GitHub Actions hourly and on manual dispatch.
 import { writeFileSync } from 'node:fs';
 
 // Illustrative stories written for the campaign concept (not real testimonials).
@@ -33,5 +33,5 @@ const out = {
   total: stories.length,
   story: stories[index],
 };
-writeFileSync(new URL('../site/live.json', import.meta.url), JSON.stringify(out, null, 2));
+writeFileSync(new URL('../live.json', import.meta.url), JSON.stringify(out, null, 2));
 console.log(`live.json -> story ${index + 1}/${stories.length} (${out.story.name}), run #${run}, trigger=${trigger}`);

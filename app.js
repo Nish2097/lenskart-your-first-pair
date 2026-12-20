@@ -654,7 +654,7 @@
   /* ------------------------------------------------------------------ *
    * Live story (written by GitHub Actions)
    * ------------------------------------------------------------------ */
-  const TRIGGERS = { schedule: 'Schedule (every 15 min)', push: 'Code push', workflow_dispatch: 'Manual run', local: 'Local build' };
+  const TRIGGERS = { schedule: 'Schedule (hourly)', push: 'Code push', workflow_dispatch: 'Manual run', local: 'Local build' };
   let builtAt = null;
   function relTime(d) {
     const s = Math.round((Date.now() - d.getTime()) / 1000);
