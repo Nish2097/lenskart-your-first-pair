@@ -311,8 +311,8 @@ fieldset { border: 0; padding: 0; margin: 0 0 22px; }
 
 /* ---------- live ---------- */
 .fold--white { background: var(--white); z-index: 1; }
-.live { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 24px 64px; }
-.live-head { grid-column: 1 / -1; max-width: 760px; }
+.live { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.15fr; gap: 24px 64px; align-items: center; }
+.live-head { max-width: 520px; }
 .live-head h2 { margin: 14px 0 14px; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.04; font-weight: 800; }
 .live-head p { margin: 0; font-size: 17px; line-height: 1.6; color: var(--indigo); }
 .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 0 rgba(28,187,180,0.6); animation: pulse 1.6s infinite; }
@@ -324,17 +324,10 @@ fieldset { border: 0; padding: 0; margin: 0 0 22px; }
 .story-quote { margin: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
 .story-quote::before { content: "“"; color: var(--teal); }
 .story-quote::after { content: "”"; color: var(--teal); }
-.story-by { margin: 22px 0 6px; font-weight: 700; }
-.story-meta { font-size: 13px; color: rgba(255,255,255,0.65); }
-.automation {
-  margin: 0; align-self: stretch;
-  border: 1px solid var(--line); border-radius: 20px; padding: 12px 28px;
-  display: flex; flex-direction: column; justify-content: center;
-}
-.automation div { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
-.automation div:last-child { border-bottom: 0; }
-.automation dt { font-size: 13px; font-weight: 600; color: var(--indigo); }
-.automation dd { margin: 0; font-family: var(--mono); font-size: 14px; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+.story-num { font-family: var(--mono); font-size: 12px; color: rgba(255,255,255,0.55); letter-spacing: 0.04em; margin-bottom: 18px; }
+.story-by { margin: 28px 0 6px; font-weight: 700; }
+.story-meta { margin: 0; font-size: 13px; color: rgba(255,255,255,0.65); display: flex; flex-wrap: wrap; gap: 4px 14px; }
+#story-when:empty { display: none; }
 .fine { grid-column: 1 / -1; margin: 0; font-size: 12px; color: var(--mist); }
 .cta {
   max-width: 1240px; margin: 96px auto 0; text-align: center;

@@ -654,17 +654,16 @@
   /* ------------------------------------------------------------------ *
    * Live story (written by GitHub Actions)
    * ------------------------------------------------------------------ */
-  const TRIGGERS = { schedule: 'Schedule (hourly)', push: 'Code push', workflow_dispatch: 'Manual run', local: 'Local build' };
   let builtAt = null;
   function relTime(d) {
     const s = Math.round((Date.now() - d.getTime()) / 1000);
-    if (s < 60) return `${Math.max(0, s)}s ago`;
+    if (s < 60) return 'just now';
     if (s < 3600) return `${Math.round(s / 60)} min ago`;
     return `${Math.round(s / 3600)} h ago`;
   }
   function paintBuilt() {
     if (!builtAt) return;
-    $('#auto-at').textContent = `${builtAt.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })} · ${relTime(builtAt)}`;
+    $('#story-when').textContent = `Posted ${relTime(builtAt)}`;
   }
   async function loadLive() {
     try {
@@ -673,15 +672,12 @@
       const d = await res.json();
       $('#story-quote').textContent = d.story.quote;
       $('#story-by').textContent = `${d.story.name}, ${d.story.age} · ${d.story.city}`;
-      $('#story-frame').textContent = `First pair: ${d.story.frame} · Story ${d.index + 1} of ${d.total}`;
-      $('#auto-by').textContent = d.publisher || 'GitHub Actions';
-      $('#auto-run').textContent = d.run ? `#${d.run}` : 'local';
-      $('#auto-trigger').textContent = TRIGGERS[d.trigger] || d.trigger;
+      $('#story-frame').textContent = `First pair: ${d.story.frame}`;
+      $('#story-num').textContent = `First #${String(d.index + 1).padStart(2, '0')}`;
       builtAt = new Date(d.generatedAt);
       paintBuilt();
     } catch (err) {
-      $('#story-quote').textContent = 'The first time the bus number was readable before the bus arrived.';
-      $('#story-by').textContent = 'Live feed unavailable, showing a default story.';
+      // keep the story already in the page
     }
   }
   loadLive();
