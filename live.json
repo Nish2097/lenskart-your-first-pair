@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T11:54:12.896Z",
-  "run": 3,
-  "trigger": "workflow_dispatch",
+  "generatedAt": "2026-12-20T17:12:21.640Z",
+  "run": 4,
+  "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 2,
+  "index": 0,
   "total": 12,
   "story": {
-    "name": "Meher",
-    "age": 12,
-    "city": "Jaipur",
-    "frame": "The Cat-Eye in Rose",
-    "quote": "The first time the stars looked like tiny dots instead of fuzzy cotton."
+    "name": "Riya",
+    "age": 9,
+    "city": "Pune",
+    "frame": "The Round in Lenskart Teal",
+    "quote": "The first time I could read the bus number before the bus stopped."
   }
 }
