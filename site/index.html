@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your First Pair — a campaign concept for Lenskart</title>
+<meta name="description" content="Your First Pair: the day the world came into focus. A campaign concept microsite.">
+<link rel="preload" href="fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Fixed layers: dotted ASCII field + the glasses that travel between folds -->
+<canvas id="field" aria-hidden="true"></canvas>
+<div id="turntable" aria-hidden="true"></div>
+<svg id="specs" viewBox="0 0 600 260" aria-hidden="true">
+  <g id="specs-g">
+    <path id="temple-l" class="frame" />
+    <path id="temple-r" class="frame" />
+    <path id="lens-l" class="lens" />
+    <path id="lens-r" class="lens" />
+    <path id="bridge" class="frame" />
+    <path id="glint-l" class="glint" />
+    <path id="glint-r" class="glint" />
+  </g>
+</svg>
+
+<header class="nav">
+  <a class="wordmark" href="#hero" aria-label="Your First Pair, home">lenskart<span>·</span><em>your first pair</em></a>
+  <span class="concept-tag">Campaign concept</span>
+  <a class="btn btn--small" href="#finder">Find your first frame</a>
+</header>
+
+<main>
+  <div class="field-zone">
+    <!-- HERO -->
+    <section id="hero" class="film">
+      <div class="film-pin">
+        <p class="eyebrow"><span class="dot"></span>Your First Pair</p>
+        <h1 class="narr" id="narr" aria-label="Everything, finally in focus.">
+          <span class="np" data-beat="0">Everything, finally in&nbsp;focus.</span>
+          <span class="np" data-beat="1" aria-hidden="true">One frame. Every&nbsp;angle.</span>
+          <span class="np" data-beat="2" aria-hidden="true">Now, look through&nbsp;it.</span>
+        </h1>
+        <p class="lede">The world is dots until you put them on. Move your cursor to see through a lens, and click to blink.</p>
+        <div class="anchor anchor--hero" data-anchor="hero"></div>
+        <div class="turn-meter" aria-hidden="true">
+          <span class="turn-deg" id="turn-deg">0°</span>
+          <span class="turn-bar"><i id="turn-fill"></i></span>
+          <span class="turn-name">Vincent Chase · VC E15666 · Black square acetate</span>
+        </div>
+        <a class="scroll-cue" href="#blur"><span>Scroll to turn them</span><i></i></a>
+      </div>
+    </section>
+
+    <!-- CONCEPT 01 -->
+    <section id="blur" class="fold fold--blur">
+      <div class="blur-copy blur-copy--top">
+        <span class="tag">Concept 01 · The Blur Before</span>
+        <h2>The blackboard used to be&nbsp;weather.</h2>
+      </div>
+      <div class="anchor anchor--big" data-anchor="blur"></div>
+      <div class="blur-copy blur-copy--bottom">
+        <p>For years you thought everyone squinted. Then two pieces of glass turned the fog back into words. Inside the lenses, the world is sharp. Outside them, it’s dots.</p>
+        <p class="film-note">Film idea: a 30-second POV spot that opens in dots and resolves into focus the moment the frames go on.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- CONCEPT 02 -->
+  <section id="firsts" class="fold fold--navy">
+    <div class="firsts-head">
+      <div class="firsts-title">
+        <span class="tag tag--light">Concept 02 · A Hundred Small Firsts</span>
+        <h2>The first pair isn’t one moment. It’s a hundred.</h2>
+        <p>An always-on social series. Each post is one tiny first that only shows up once your eyes are corrected, shared by people about the day they got their glasses.</p>
+      </div>
+      <div class="anchor anchor--small" data-anchor="firsts"></div>
+    </div>
+
+    <ol class="firsts-grid">
+      <li class="first-card">
+        <svg viewBox="0 0 120 80" class="doodle"><path d="M20 62 C30 20 80 10 100 18 C92 50 60 70 20 62Z"/><path d="M20 62 L84 24 M40 50 L44 34 M56 41 L64 30 M48 46 L66 46 M64 36 L78 36"/></svg>
+        <span class="num">First #01</span>
+        <p>The first time trees had separate&nbsp;leaves.</p>
+      </li>
+      <li class="first-card">
+        <svg viewBox="0 0 120 80" class="doodle"><rect x="14" y="12" width="92" height="52" rx="3"/><path d="M26 30 H58 M26 42 H48 M68 30 L76 42 L90 24 M40 72 H80"/></svg>
+        <span class="num">First #02</span>
+        <p>The first time the back bench could read the&nbsp;board.</p>
+      </li>
+      <li class="first-card">
+        <svg viewBox="0 0 120 80" class="doodle"><path d="M30 20 l3 8 8 1 -6 5 2 8 -7 -4 -7 4 2 -8 -6 -5 8 -1z"/><path d="M82 14 l2 5 5 .5 -4 3 1 5 -4 -2.5 -4 2.5 1 -5 -4 -3 5 -.5z"/><circle cx="64" cy="50" r="2"/><circle cx="94" cy="44" r="1.6"/><circle cx="20" cy="56" r="1.4"/><path d="M10 70 C40 60 80 60 110 70"/></svg>
+        <span class="num">First #03</span>
+        <p>The first night stars were dots instead of&nbsp;smudges.</p>
+      </li>
+      <li class="first-card">
+        <svg viewBox="0 0 120 80" class="doodle"><circle cx="60" cy="38" r="24"/><path d="M50 34 h0.1 M70 34 h0.1 M48 46 C54 54 66 54 72 46 M38 30 c4 -2 8 -2 10 0 M72 30 c4 -2 8 -2 10 0 M40 48 l-6 2 M80 48 l6 2"/></svg>
+        <span class="num">First #04</span>
+        <p>The first time you saw Mum’s laugh lines from across the&nbsp;room.</p>
+      </li>
+      <li class="first-card">
+        <svg viewBox="0 0 120 80" class="doodle"><rect x="12" y="10" width="96" height="56" rx="4"/><path d="M34 52 H86 M42 58 H78 M54 26 l14 8 -14 8z"/></svg>
+        <span class="num">First #05</span>
+        <p>The first film where subtitles were&nbsp;optional.</p>
+      </li>
+      <li class="first-card">
+        <svg viewBox="0 0 120 80" class="doodle"><path d="M20 66 L42 22 L60 50 L74 32 L100 66Z"/><circle cx="88" cy="20" r="7"/><path d="M8 66 H112"/></svg>
+        <span class="num">First #06</span>
+        <p>The first time the hills had an&nbsp;outline.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- CONCEPT 03 / INTERACTIVE -->
+  <section id="finder" class="fold fold--mint">
+    <div class="finder">
+      <form class="finder-form" id="finder-form" autocomplete="off">
+        <span class="tag">Concept 03 · Frame Your First</span>
+        <h2>Your first frame, in four&nbsp;taps.</h2>
+        <p class="finder-intro">Pick what fits. The glasses change shape as you choose, so you can see your first pair before you ever try it on.</p>
+
+        <label class="field-label" for="who-name">Whose first pair?</label>
+        <input id="who-name" name="name" type="text" maxlength="18" placeholder="Type a name (Riya, Kabir, me…)" />
+
+        <fieldset>
+          <legend>Face shape</legend>
+          <div class="chips" data-key="face">
+            <button type="button" data-v="round" aria-pressed="true">Round</button>
+            <button type="button" data-v="oval">Oval</button>
+            <button type="button" data-v="square">Square</button>
+            <button type="button" data-v="heart">Heart</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Vibe</legend>
+          <div class="chips" data-key="vibe">
+            <button type="button" data-v="classic" aria-pressed="true">Classic</button>
+            <button type="button" data-v="bold">Bold</button>
+            <button type="button" data-v="playful">Playful</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Colour</legend>
+          <div class="swatches" data-key="color">
+            <button type="button" data-v="#000042" style="--sw:#000042" aria-pressed="true" aria-label="Midnight navy"></button>
+            <button type="button" data-v="#1CBBB4" style="--sw:#1CBBB4" aria-label="Lenskart teal"></button>
+            <button type="button" data-v="#8A4B23" style="--sw:#8A4B23" aria-label="Tortoise"></button>
+            <button type="button" data-v="#D9779B" style="--sw:#D9779B" aria-label="Rose"></button>
+            <button type="button" data-v="#B8913A" style="--sw:#B8913A" aria-label="Gold"></button>
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="finder-stage">
+        <div class="anchor anchor--finder" data-anchor="finder"></div>
+        <div class="result" aria-live="polite">
+          <span class="result-for" id="result-for">Your first pair</span>
+          <strong id="result-name">The Rectangle</strong>
+          <span id="result-why">Clean angles that sharpen soft, round features.</span>
+        </div>
+        <div class="vision">
+          <label for="power">Drag to your new prescription <output id="power-out">-3.00 D</output></label>
+          <input id="power" type="range" min="-4" max="0" step="0.25" value="-3" />
+          <p id="vision-text" class="vision-text">Hello, sharp world.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE / AUTOMATED -->
+  <section id="live" class="fold fold--white">
+    <div class="live">
+      <div class="live-head">
+        <span class="tag"><span class="pulse"></span>Live · Today’s First</span>
+        <h2>One new first-pair story, posted on a schedule.</h2>
+        <p>Nobody has to press publish. A scheduled GitHub Actions job picks the next story, rebuilds this page and deploys it. The stamp below shows which run you’re looking at.</p>
+      </div>
+      <article class="story-card" id="story-card">
+        <p class="story-quote" id="story-quote">Loading today’s first…</p>
+        <p class="story-by" id="story-by"></p>
+        <div class="story-meta">
+          <span id="story-frame"></span>
+        </div>
+      </article>
+      <dl class="automation" id="automation">
+        <div><dt>Published by</dt><dd id="auto-by">—</dd></div>
+        <div><dt>Run</dt><dd id="auto-run">—</dd></div>
+        <div><dt>Built at</dt><dd id="auto-at">—</dd></div>
+        <div><dt>Trigger</dt><dd id="auto-trigger">—</dd></div>
+      </dl>
+      <p class="fine">The stories here are written to show the format. They aren’t real customer testimonials.</p>
+    </div>
+
+    <div class="cta">
+      <h2>Somebody’s first pair is out there.</h2>
+      <p>Start with a free eye test at a store near you.</p>
+      <a class="btn" href="https://www.lenskart.com" rel="noopener">Book a free eye test</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><strong>Your First Pair</strong> is a campaign concept prepared for Lenskart. This is not an official Lenskart website.</p>
+</footer>
+
+<script>
+  // Lenskart product shots (Vincent Chase VC E15666), in rotation order. Last view repeats the first to close the loop.
+  window.TURN_VIEWS = [
+    { src: 'img/vc-e15666-1.jpg', w: 500, dy: -10 },
+    { src: 'img/vc-e15666-2.jpg', w: 500, dy: -6 },
+    { src: 'img/vc-e15666-3.jpg', w: 500, dy: -10 },
+    { src: 'img/vc-e15666-2.jpg', w: 500, dy: -6, flip: true },
+    { src: 'img/vc-e15666-1.jpg', w: 500, dy: -10 }
+  ];
+</script>
+<script src="app.js" defer></script>
+</body>
+</html>

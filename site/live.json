@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-20T11:39:56.973Z",
+  "run": 0,
+  "trigger": "local",
+  "publisher": "Local build",
+  "index": 10,
+  "total": 12,
+  "story": {
+    "name": "Zoya",
+    "age": 23,
+    "city": "Kolkata",
+    "frame": "The Wayfarer in Rose",
+    "quote": "The first time I recognised my friends from across the street."
+  }
+}
