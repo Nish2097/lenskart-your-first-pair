@@ -150,7 +150,6 @@ main { position: relative; z-index: 1; }
   position: absolute; left: 50%; top: 50%;
   width: var(--tt-w, 600px); height: auto;
   transform: translate(-50%, -50%);
-  mix-blend-mode: multiply;   /* product shots sit on white: let the dot field through */
   opacity: 0;
   user-select: none;
 }

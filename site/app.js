@@ -312,14 +312,12 @@
   const F = { CW: 10, CH: 14, cols: 0, rows: 0, W: 0, H: 0, dpr: 1, zoneTop: 0, zoneH: 0,
               sCols: 0, sRows: 0, sharp: null, soft: null, cleared: false };
   const ripples = [];
-  const lensCursor = { x: innerWidth / 2, y: innerHeight * 0.4, r: 92 };
 
   function sizeCanvas() {
     F.dpr = Math.min(2, devicePixelRatio || 1);
     F.W = innerWidth; F.H = innerHeight;
     const small = F.W < 700;
     F.CW = small ? 9 : 10; F.CH = small ? 13 : 14;
-    lensCursor.r = small ? 70 : 92;
     canvas.width = Math.round(F.W * F.dpr);
     canvas.height = Math.round(F.H * F.dpr);
     F.cols = Math.ceil(F.W / F.CW) + 1;
@@ -492,7 +490,6 @@
 
     // ---- sharp glyphs, seen through lenses
     const regions = [];
-    regions.push({ type: 'circle', x: lensCursor.x, y: lensCursor.y, r: lensCursor.r });
     if (stage.visible && stage.lensActive) {
       const ctr = p => { let x = 0, y = 0; for (let i = 0; i < p.length; i += 2) { x += p[i]; y += p[i + 1]; } return [x / (p.length / 2), y / (p.length / 2)]; };
       const [lx0, ly0] = ctr(stage.screenL), [rx0, ry0] = ctr(stage.screenR);
@@ -559,21 +556,6 @@
       ctx.restore();
     }
 
-    // cursor lens ring with optometrist ticks
-    const { x: lx, y: ly, r: lr } = lensCursor;
-    if (ly < bottom + lr) {
-      ctx.strokeStyle = '#1CBBB4';
-      ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.arc(lx, ly, lr, 0, Math.PI * 2); ctx.stroke();
-      ctx.lineWidth = 1.5;
-      ctx.beginPath();
-      for (let i = 0; i < 4; i++) {
-        const a = i * Math.PI / 2 + Math.PI / 4;
-        ctx.moveTo(lx + Math.cos(a) * (lr - 7), ly + Math.sin(a) * (lr - 7));
-        ctx.lineTo(lx + Math.cos(a) * (lr + 7), ly + Math.sin(a) * (lr + 7));
-      }
-      ctx.stroke();
-    }
   }
 
   /* ------------------------------------------------------------------ *
@@ -593,18 +575,11 @@
   let nextAutoBlink = performance.now() + 3500;
   function updateCursor(now) {
     const idle = now - mouse.last > 2600 || mouse.kind === 'touch' && now - mouse.last > 1200;
-    let tx, ty;
-    if (idle && !reduceMotion) {
-      // autopilot: the lens wanders on its own so the page is alive while you watch
-      tx = F.W * (0.5 + 0.34 * Math.sin(now * 0.00042));
-      ty = F.H * (0.42 + 0.2 * Math.sin(now * 0.00067 + 1.3));
-      if (now > nextAutoBlink) { ripples.push({ x: tx, y: ty, t0: now }); nextAutoBlink = now + 4200; }
-    } else {
-      tx = mouse.x; ty = mouse.y;
+    // when nobody is interacting, the page blinks on its own every few seconds
+    if (idle && !reduceMotion && now > nextAutoBlink) {
+      ripples.push({ x: F.W * (0.2 + 0.6 * Math.random()), y: F.H * (0.25 + 0.5 * Math.random()), t0: now });
+      nextAutoBlink = now + 4200;
     }
-    const k = idle ? 0.05 : 0.28;
-    lensCursor.x = lerp(lensCursor.x, tx, k);
-    lensCursor.y = lerp(lensCursor.y, ty, k);
     const tnx = idle ? 0 : clamp((mouse.x / F.W - 0.5) * 2, -1, 1);
     const tny = idle ? 0 : clamp((mouse.y / F.H - 0.5) * 2, -1, 1);
     mouse.nx = lerp(mouse.nx, tnx, 0.08);
