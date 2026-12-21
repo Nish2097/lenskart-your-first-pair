@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-21T08:45:06.256Z",
-  "run": 7,
+  "generatedAt": "2026-12-21T18:51:20.065Z",
+  "run": 8,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 6,
+  "index": 11,
   "total": 12,
   "story": {
-    "name": "Ananya",
-    "age": 41,
-    "city": "Mumbai",
-    "frame": "The Oval in Tortoise",
-    "quote": "The first time the menu didn’t need to be held at arm’s length."
+    "name": "Neel",
+    "age": 52,
+    "city": "Indore",
+    "frame": "The Aviator in Midnight Navy",
+    "quote": "The first time my granddaughter’s drawings had details."
   }
 }
