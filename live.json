@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T08:44:23.900Z",
-  "run": 10,
+  "generatedAt": "2026-12-22T16:39:01.192Z",
+  "run": 11,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 8,
+  "index": 5,
   "total": 12,
   "story": {
-    "name": "Tara",
-    "age": 19,
-    "city": "Chennai",
-    "frame": "The Cat-Eye in Midnight Navy",
-    "quote": "The first film where I didn’t need the subtitles."
+    "name": "Dev",
+    "age": 15,
+    "city": "Delhi",
+    "frame": "The Aviator in Gold",
+    "quote": "The first time I could read the board from the back bench."
   }
 }
