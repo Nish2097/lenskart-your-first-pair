@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T02:09:22.350Z",
-  "run": 13,
+  "generatedAt": "2026-12-23T09:49:10.802Z",
+  "run": 14,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 9,
+  "index": 5,
   "total": 12,
   "story": {
-    "name": "Vihaan",
-    "age": 8,
-    "city": "Ahmedabad",
-    "frame": "The Round in Midnight Navy",
-    "quote": "The first time the hills behind school had an outline."
+    "name": "Dev",
+    "age": 15,
+    "city": "Delhi",
+    "frame": "The Aviator in Gold",
+    "quote": "The first time I could read the board from the back bench."
   }
 }
