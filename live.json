@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T22:49:58.608Z",
-  "run": 16,
+  "generatedAt": "2026-12-24T03:10:01.394Z",
+  "run": 17,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 11,
+  "index": 5,
   "total": 12,
   "story": {
-    "name": "Neel",
-    "age": 52,
-    "city": "Indore",
-    "frame": "The Aviator in Midnight Navy",
-    "quote": "The first time my granddaughter’s drawings had details."
+    "name": "Dev",
+    "age": 15,
+    "city": "Delhi",
+    "frame": "The Aviator in Gold",
+    "quote": "The first time I could read the board from the back bench."
   }
 }
