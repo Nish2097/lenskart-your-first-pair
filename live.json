@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-28T07:57:50.564Z",
-  "run": 34,
+  "generatedAt": "2026-12-28T18:54:47.104Z",
+  "run": 35,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 5,
+  "index": 2,
   "total": 12,
   "story": {
-    "name": "Dev",
-    "age": 15,
-    "city": "Delhi",
-    "frame": "The Aviator in Gold",
-    "quote": "The first time I could read the board from the back bench."
+    "name": "Meher",
+    "age": 12,
+    "city": "Jaipur",
+    "frame": "The Cat-Eye in Rose",
+    "quote": "The first time the stars looked like tiny dots instead of fuzzy cotton."
   }
 }
