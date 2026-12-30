@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T07:49:47.493Z",
-  "run": 40,
+  "generatedAt": "2026-12-30T15:58:35.373Z",
+  "run": 41,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 11,
+  "index": 8,
   "total": 12,
   "story": {
-    "name": "Neel",
-    "age": 52,
-    "city": "Indore",
-    "frame": "The Aviator in Midnight Navy",
-    "quote": "The first time my granddaughter’s drawings had details."
+    "name": "Tara",
+    "age": 19,
+    "city": "Chennai",
+    "frame": "The Cat-Eye in Midnight Navy",
+    "quote": "The first film where I didn’t need the subtitles."
   }
 }
