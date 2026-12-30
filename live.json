@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T00:25:32.014Z",
-  "run": 39,
+  "generatedAt": "2026-12-30T07:49:47.493Z",
+  "run": 40,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 4,
+  "index": 11,
   "total": 12,
   "story": {
-    "name": "Sana",
-    "age": 27,
-    "city": "Hyderabad",
-    "frame": "The Wayfarer in Midnight Navy",
-    "quote": "The first time I noticed every tree has its own leaves."
+    "name": "Neel",
+    "age": 52,
+    "city": "Indore",
+    "frame": "The Aviator in Midnight Navy",
+    "quote": "The first time my granddaughter’s drawings had details."
   }
 }
