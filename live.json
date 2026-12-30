@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T15:58:35.373Z",
-  "run": 41,
+  "generatedAt": "2026-12-30T21:59:13.245Z",
+  "run": 42,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 8,
+  "index": 9,
   "total": 12,
   "story": {
-    "name": "Tara",
-    "age": 19,
-    "city": "Chennai",
-    "frame": "The Cat-Eye in Midnight Navy",
-    "quote": "The first film where I didn’t need the subtitles."
+    "name": "Vihaan",
+    "age": 8,
+    "city": "Ahmedabad",
+    "frame": "The Round in Midnight Navy",
+    "quote": "The first time the hills behind school had an outline."
   }
 }
