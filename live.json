@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-31T10:35:33.535Z",
-  "run": 44,
+  "generatedAt": "2026-12-31T18:36:52.873Z",
+  "run": 45,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 2,
+  "index": 11,
   "total": 12,
   "story": {
-    "name": "Meher",
-    "age": 12,
-    "city": "Jaipur",
-    "frame": "The Cat-Eye in Rose",
-    "quote": "The first time the stars looked like tiny dots instead of fuzzy cotton."
+    "name": "Neel",
+    "age": 52,
+    "city": "Indore",
+    "frame": "The Aviator in Midnight Navy",
+    "quote": "The first time my granddaughter’s drawings had details."
   }
 }
