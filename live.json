@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-01T16:35:35.884Z",
-  "run": 48,
+  "generatedAt": "2027-01-01T22:39:45.016Z",
+  "run": 49,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 6,
+  "index": 7,
   "total": 12,
   "story": {
-    "name": "Ananya",
-    "age": 41,
-    "city": "Mumbai",
-    "frame": "The Oval in Tortoise",
-    "quote": "The first time the menu didn’t need to be held at arm’s length."
+    "name": "Ishaan",
+    "age": 10,
+    "city": "Lucknow",
+    "frame": "The Rectangle in Lenskart Teal",
+    "quote": "The first time the football didn’t disappear into the sky."
   }
 }
