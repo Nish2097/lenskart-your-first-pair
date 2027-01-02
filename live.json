@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2027-01-02T11:18:35.972Z",
-  "run": 51,
+  "generatedAt": "2027-01-02T18:13:48.653Z",
+  "run": 52,
   "trigger": "schedule",
   "publisher": "GitHub Actions (scheduled agent)",
-  "index": 0,
+  "index": 4,
   "total": 12,
   "story": {
-    "name": "Riya",
-    "age": 9,
-    "city": "Pune",
-    "frame": "The Round in Lenskart Teal",
-    "quote": "The first time I could read the bus number before the bus stopped."
+    "name": "Sana",
+    "age": 27,
+    "city": "Hyderabad",
+    "frame": "The Wayfarer in Midnight Navy",
+    "quote": "The first time I noticed every tree has its own leaves."
   }
 }
